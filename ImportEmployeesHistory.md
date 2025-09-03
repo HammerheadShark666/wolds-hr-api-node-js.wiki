@@ -126,3 +126,8 @@ To delete a specific import batch, send a `DELETE` request to `/v1/import/employ
 3. Delete import batches with `DELETE /v1/import/employees/history/:id` as needed.  
 
 All responses are JSON arrays or objects with consistent structure for tracking import operations.
+
+### Code
+
+The code for import employee history routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/importEmployeeHistory.routes.ts)
+
