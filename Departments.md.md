@@ -35,6 +35,15 @@ To retrieve a specific department by ID, send a `GET` request to `/v1/department
   "name": "Engineering"
 }
 
+### GET /departments/name/:name
+
+To retrieve a specific department by name, send a `GET` request to `/v1/departments/name/:name`, replacing `:name` with the department's name. Example response:
+
+{
+  "id": "1",
+  "name": "Engineering"
+}
+
 ### PUT /departments/:id
 
 To update a department, send a `PUT` request to `/v1/departments/:id` with the updated department data:
@@ -45,24 +54,17 @@ To update a department, send a `PUT` request to `/v1/departments/:id` with the u
 
 The server will respond with the updated department object:
 
-{
-  "id": "1",
-  "name": "Operations"
+{ 
+  "message": "Department updated successfully", 
+  "departmentId": 1 
 }
 
 ### DELETE /departments/:id
 
 To delete a department, send a `DELETE` request to `/v1/departments/:id`. The response confirms deletion:
 
-{
-  "message": "Department deleted"
-}
-
-To retrieve a department by name, send a `GET` request to `/v1/departments/name/:name`. Example response:
-
-{
-  "id": "2",
-  "name": "Human Resources"
+{ 
+  "message": "Department deleted" 
 }
 
 **Middleware and Security:**  
