@@ -85,3 +85,5 @@ To find a user by username, send a `GET` request to `/v1/users/username/:usernam
 5. Lookup users by username with `GET /v1/users/username/:username`.  
 
 All responses are JSON objects representing user accounts, ensuring consistent structure for frontend consumption and system integration.
+
+The code for import employee history can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/user.routes.ts)
