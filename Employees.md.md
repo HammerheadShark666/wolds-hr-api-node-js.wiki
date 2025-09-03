@@ -6,15 +6,18 @@ This API allows you to manage employees, including creating, retrieving, updatin
 
 To search employees with filters and paging, send a `GET` request to `/v1/employees/search` with a JSON body:
 
+```
 {
   "keyword": "jones,
   "departmentId": 68b7ffb73fb362397e6c37f0,
   "page": 1,
   "pageSize": 5
 }
+```
 
 The response will be:
 
+```
 {
   "page": 1;
   "pageSize": 5;
@@ -33,11 +36,13 @@ The response will be:
   "error": null;
   "success": true;
 }
+```
  
 ### POST /employees
 
 To create a new employee, send a `POST` request to `/v1/employees` with a JSON body:
 
+```
 {
   "firstName": "Alice",
   "lastName": "Johnson",
@@ -47,9 +52,11 @@ To create a new employee, send a `POST` request to `/v1/employees` with a JSON b
   "phoneNumber: "34534534534",
   "departmentId": "68b7ffb73fb362397e6c37f0"
 }
+```
 
 The server responds with the created employee object:
 
+```
 {
   "id": string;
   "surname": "Alice",
@@ -62,11 +69,13 @@ The server responds with the created employee object:
   "departmentId": "68b7ffb73fb362397e6c37f0";
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
+```
 
 ### GET employees/:id
  
 To retrieve a specific employee by ID, send a `GET` request to `/v1/employees/:id`. Example response:
 
+```
 {
   "id": string;
   "surname": "Alice",
@@ -79,11 +88,13 @@ To retrieve a specific employee by ID, send a `GET` request to `/v1/employees/:i
   "departmentId": "68b7ffb73fb362397e6c37f0";
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
+```
 
 ### PUT employees/:id
 
 To update an employee, send a `PUT` request to `/v1/employees/:id` with the updated data:
 
+```
 { 
   "surname": "Alice",
   "firstName": "Johnson",
@@ -93,9 +104,11 @@ To update an employee, send a `PUT` request to `/v1/employees/:id` with the upda
   "phoneNumber": "34534534534", 
   "departmentId": "68b7ffb73fb362397e6c37f0"; 
 }
+```
 
 The server responds with the updated employee object:
 
+```
 {
   "id": string;
   "surname": "Alice",
@@ -108,20 +121,28 @@ The server responds with the updated employee object:
   "departmentId": "68b7ffb73fb362397e6c37f0";
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
+```
 
 ### DELETE employees/:id
 
 To delete an employee, send a `DELETE` request to `/v1/employees/:id`. Example response:
 
+```
 {
   "message": "Employee deleted - 68b7ffb73fb362397e6c37f0"
 }
+```
 
 ### POST employees/photo/upload/:id
 
 To upload a profile photo for an employee, send a `POST` request to `/v1/employees/photo/upload/:id` with multipart/form-data containing a `photo` field. The server responds with:
 
- { "id": "68b7ffb73fb362397e6c37f0", "filename": "00043439-5a84-4135-970d-152b2cd82bbe.jpg"} 
+```
+{ 
+  "id": "68b7ffb73fb362397e6c37f0", 
+  "filename": "00043439-5a84-4135-970d-152b2cd82bbe.jpg"
+} 
+```
 
 **Middleware and Security:**  
 - `asyncUtilWrap` handles async errors centrally.  
