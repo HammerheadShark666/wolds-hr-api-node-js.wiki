@@ -53,3 +53,13 @@ To access protected routes, such as `/v1/authentication/me`, simply make a `GET`
 5. To log out, client calls `/v1/logout`; server clears both cookies.
 
 This approach ensures tokens are **secure from JavaScript**, reducing XSS risks, and simplifies client-side logic because tokens are handled automatically by the browser.
+
+### Code
+
+The code for login routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/login.routes.ts)
+
+The code for authenticate routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/authenticate.routes.ts)
+
+The code for refresh token routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/refreshToken.routes.ts)
+
+
