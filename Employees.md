@@ -158,3 +158,7 @@ To upload a profile photo for an employee, send a `POST` request to `/v1/employe
 4. Upload profile photos using `POST /v1/employees/photo/upload/:id`.  
 
 All responses are JSON objects or arrays representing employees, ensuring consistent structure for frontend consumption and integration with other services.
+
+### Code
+
+The code for employee routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/employee.routes.ts)
