@@ -1,4 +1,4 @@
-### Employee Endpoints
+# Employee Endpoints
 
 This API allows you to manage employees, including creating, retrieving, updating, deleting, and searching employees. All request payloads are validated using Zod schemas, and most endpoints are protected with JWT-based authentication using HTTP-only cookies. The middleware `asyncUtilWrap` handles asynchronous errors centrally, and `multerMiddleware` is used for file uploads such as employee photos.
 
