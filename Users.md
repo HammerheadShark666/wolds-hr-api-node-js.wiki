@@ -2,6 +2,8 @@
 
 This API allows you to manage users, including creating, updating, retrieving, and deleting user accounts. All request payloads are validated using Zod schemas, and protected endpoints require JWT-based authentication using HTTP-only cookies. The middleware `asyncUtilWrap` handles asynchronous errors centrally.
 
+---
+
 ### POST users
 
 To create a new user, send a `POST` request to `/v1/users` with a JSON body containing the username, password, and role:
@@ -22,7 +24,7 @@ The server responds with the created user object:
   "userId": "68b7ffb83fb362397e6c3827"
 }
 ```
-
+---
 ### PUT users
 
 To update an existing user, send a `PUT` request to `/v1/users` with the updated data. Example request:
@@ -41,6 +43,7 @@ The server responds with the updated user object:
   "userId": "68b7ffb83fb362397e6c3827"
 }
 ```
+---
 ### GET users/:id
 
 To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Example response:
@@ -52,6 +55,7 @@ To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Exam
   "role": "clerk"
 }
 ```
+---
 ### DELETE users/:id
 
 To delete a user, send a `DELETE` request to `/v1/users/:id`. The server responds with:
@@ -61,6 +65,7 @@ To delete a user, send a `DELETE` request to `/v1/users/:id`. The server respond
   "userId": "68b7ffb83fb362397e6c3827"
 }
 ```
+---
 ### GET users/username/:username
 
 To find a user by username, send a `GET` request to `/v1/users/username/:username`. Example response:
@@ -72,7 +77,7 @@ To find a user by username, send a `GET` request to `/v1/users/username/:usernam
   "role": "clerk"
 }
 ```
-
+---
 **Middleware and Security:**  
 - `asyncUtilWrap` handles asynchronous errors.  
 - `validateAccessToken` ensures the HTTP-only `accessToken` cookie is valid for protected routes.  
@@ -86,6 +91,7 @@ To find a user by username, send a `GET` request to `/v1/users/username/:usernam
 
 All responses are JSON objects representing user accounts, ensuring consistent structure for frontend consumption and system integration.
 
+---
 ### Code
 
 The code for user routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/user.routes.ts)
