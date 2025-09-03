@@ -18,7 +18,7 @@ To view the full import history, send a `GET` request to `/v1/import/employees/h
 ]
 ```
 
-### import/employees/history/imported
+### POST import/employees/history/imported
 
 To view only successfully imported records with paging, send a `GET` request to `/v1/import/employees/history/imported`. 
 ```
@@ -49,7 +49,7 @@ Example response:
 }
 ```
 
-### import/employees/history/existing
+### POST import/employees/history/existing
 
 To view skipped records (already existing), use `/v1/import/employees/history/existing`. 
 ```
@@ -80,6 +80,8 @@ Example response:
 }
 ``` 
 
+### POST import/employees/history/error
+
 To view failed records, use `/v1/import/employees/history/error`. 
 
 
@@ -88,7 +90,7 @@ Each endpoint returns an array of employee objects or error details.
 
 
 
-
+### DELETE import/employees/history/:id
 
 
 To delete a specific import batch, send a `DELETE` request to `/v1/import/employees/history/:id`, replacing `:id` with the batch ID. Example response:
