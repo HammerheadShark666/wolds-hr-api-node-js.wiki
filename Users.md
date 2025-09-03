@@ -1,6 +1,8 @@
-# Users Endpoints
+# User Endpoints
 
 This API allows you to manage users, including creating, updating, retrieving, and deleting user accounts. All request payloads are validated using Zod schemas, and protected endpoints require JWT-based authentication using HTTP-only cookies. The middleware `asyncUtilWrap` handles asynchronous errors centrally.
+
+### POST users
 
 To create a new user, send a `POST` request to `/v1/users` with a JSON body containing the username, password, and role:
 
@@ -18,6 +20,8 @@ The server responds with the created user object:
   "role": "employee"
 }
 
+### PUT users
+
 To update an existing user, send a `PUT` request to `/v1/users` with the updated data. Example request:
 
 {
@@ -33,6 +37,8 @@ The server responds with the updated user object:
   "role": "manager"
 }
 
+### GET users/:id
+
 To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Example response:
 
 {
@@ -41,11 +47,15 @@ To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Exam
   "role": "manager"
 }
 
+### DELETE users/:id
+
 To delete a user, send a `DELETE` request to `/v1/users/:id`. The server responds with:
 
 {
   "message": "User deleted"
 }
+
+### GET users/username/:username
 
 To find a user by username, send a `GET` request to `/v1/users/username/:username`. Example response:
 
