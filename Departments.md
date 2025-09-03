@@ -79,4 +79,6 @@ To delete a department, send a `DELETE` request to `/v1/departments/:id`. The re
 4. Delete a department using `DELETE /v1/departments/:id`.  
 5. Optionally, find a department by name using `/v1/departments/name/:name`.  
 
-All responses are JSON objects or arrays representing departments. This ensures a consistent structure for frontend consumption and integration with other services.
+### Code
+
+The code for department routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/department.routes.ts)
