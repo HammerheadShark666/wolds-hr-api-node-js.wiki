@@ -83,17 +83,33 @@ Example response:
 ### POST import/employees/history/error
 
 To view failed records, use `/v1/import/employees/history/error`. 
-
-
-
-Each endpoint returns an array of employee objects or error details.
-
-
+```
+{
+  "id": "68b7ffb73fb362397e6c37f0";
+  "page": 1;
+  "pageSize": 5;
+}
+```
+Example response:
+```
+{
+  "page": 1,
+  "pageSize": 5,
+  "totalEmployees": 12,
+  "totalPages": 3, 
+  "employees": [{"_id": "68b7ffb83fb362397e6c3829",
+                 "employee": "Jackson,Peter,1944-12-08,1999-10-02,,,",
+                 "error": [
+                    "Date of birth must be after Jan 1, 1950",
+                    "Hire date must be after Jan 1, 2000"
+               ],
+               "importEmployeesId": "68b7ffb73fb362397e6c37f0"}] 
+}
+``` 
 
 ### DELETE import/employees/history/:id
 
-
-To delete a specific import batch, send a `DELETE` request to `/v1/import/employees/history/:id`, replacing `:id` with the batch ID. Example response:
+To delete a specific import batch, send a `DELETE` request to `/v1/import/employees/history/:id`, replacing `:id` with the import history id. Example response:
 ```
 {
   "message": "Import history deleted"
