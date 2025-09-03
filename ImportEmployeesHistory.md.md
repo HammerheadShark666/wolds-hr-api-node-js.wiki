@@ -35,12 +35,50 @@ Example response:
   "pageSize": 5,
   "totalEmployees": 12,
   "totalPages": 3,
-  "employees": [{}]
+  "employees": [{
+    "id": "101",
+    "firstName": "John",
+    "lastName": "Doe",
+    "dateOfBirth": "1999-10-07",
+    "hireDate": "2020-11-23",
+    "email": "john.doe@example.com",
+    "photo: "00043439-5a84-4135-970d-152b2cd82bbe.jpg",
+    "phoneNumber: "34534534534",
+    "departmentId": "68b7ffb73fb362397e6c37f0"
+  }]
 }
 ```
 
-To view skipped records (already existing), use `/v1/import/employees/history/existing`. 
+### import/employees/history/existing
 
+To view skipped records (already existing), use `/v1/import/employees/history/existing`. 
+```
+{
+  "id": "68b7ffb73fb362397e6c37f0";
+  "page": 1;
+  "pageSize": 5;
+}
+```
+Example response:
+```
+{
+  "page": 1,
+  "pageSize": 5,
+  "totalEmployees": 12,
+  "totalPages": 3,
+  "employees": [{
+    "id": "101",
+    "firstName": "John",
+    "lastName": "Doe",
+    "dateOfBirth": "1999-10-07",
+    "hireDate": "2020-11-23",
+    "email": "john.doe@example.com",
+    "photo: "00043439-5a84-4135-970d-152b2cd82bbe.jpg",
+    "phoneNumber: "34534534534",
+    "departmentId": "68b7ffb73fb362397e6c37f0"
+  }]
+}
+``` 
 
 To view failed records, use `/v1/import/employees/history/error`. 
 
