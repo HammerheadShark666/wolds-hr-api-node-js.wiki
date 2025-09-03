@@ -35,7 +35,7 @@ The API provides:
 ---
 
 ## Endpoints
-- [Authentication](Authentication.md)
+- [Authentication](Authentication)
 - [Departments](Departments.md)
 - [Employees](Employees.md)
 - [Import Employees](ImportEmployees.md)
