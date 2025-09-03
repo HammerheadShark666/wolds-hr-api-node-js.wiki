@@ -30,6 +30,7 @@ The response will be:
     "dateOfBirth": "1999-10-07",
     "hireDate": "2020-11-23",
     "email": "john.doe@example.com",
+    "photo: "00043439-5a84-4135-970d-152b2cd82bbe.jpg",
     "phoneNumber: "34534534534",
     "departmentId": "68b7ffb73fb362397e6c37f0"
   }];
@@ -65,7 +66,7 @@ The server responds with the created employee object:
   "hireDate": "2020-11-23",
   "email": "alice.johnson@example.com",
   "phoneNumber": "34534534534",
-  "photo2: null;
+  "photo: null;
   "departmentId": "68b7ffb73fb362397e6c37f0";
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
@@ -84,7 +85,7 @@ To retrieve a specific employee by ID, send a `GET` request to `/v1/employees/:i
   "hireDate": "2020-11-23",
   "email": "alice.johnson@example.com",
   "phoneNumber": "34534534534",
-  "photo2: null;
+  "photo: null;
   "departmentId": "68b7ffb73fb362397e6c37f0";
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
