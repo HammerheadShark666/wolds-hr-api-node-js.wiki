@@ -13,6 +13,7 @@ Tests cover:
 
 The test include CRUD operations, search functionality, file uploads, and import history management.
 
+---
 ### Code
 
 The code for testing can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/tree/main/src/__tests__)
