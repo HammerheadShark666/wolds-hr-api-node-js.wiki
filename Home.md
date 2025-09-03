@@ -25,6 +25,13 @@ The API provides:
 - **Jest** – Testing
 
 ---
+## Database
+
+The database is a MongoDB database, hosted on MongoDb Atlas.
+
+<img width="900" src="https://github.com/user-attachments/assets/94b20eb9-8906-441a-9321-d6ff4b697a5a" />
+ 
+---
 
 ## Middleware
 - **asyncUtilWrap** → Wraps async route handlers for error handling
