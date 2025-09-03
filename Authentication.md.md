@@ -5,12 +5,12 @@ This API uses JWT-based authentication with **HTTP-only cookies**. When a user l
 ### POST /login
 
 To log in, send a POST request to /v1/login with a JSON body containing your username and password: 
-
+```
 {
   "username": "johndoe",
   "password": "secret123"
 }
-
+```
 On successful login, the server sets two HTTP-only cookies in the response:
 
 - `accessToken` → expires in a short duration (e.g., 15 minutes)
@@ -19,10 +19,11 @@ On successful login, the server sets two HTTP-only cookies in the response:
 ### POST /logout
 
 To log out, send a POST request to /v1/logout. This will invalidate your refresh token. Example response: 
-
+```
 {
   "message": "Logged out successfully"
 }
+```
 
 ### POST /refresh-token
 
@@ -36,10 +37,12 @@ If the access token expires, the client can request a new access token by callin
 
 To access protected routes, such as `/v1/authentication/me`, simply make a `GET` request. The browser automatically includes the `accessToken` cookie, so you do not need to manually attach Authorization headers. Example response:
 
+```
 {
     message: 'Token is valid',
     user: account,
 }
+```
 
 **Authentication Flow using HTTP-only cookies:**
 
