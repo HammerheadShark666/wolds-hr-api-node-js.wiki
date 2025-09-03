@@ -36,9 +36,9 @@ The API provides:
 
 ## Endpoints
 - [Authentication](Authentication)
-- [Departments](Departments.md)
-- [Employees](Employees.md)
-- [Import Employees](ImportEmployees.md)
-- [Import Employees History](ImportEmployeesHistory.md)
-- [Users](Users.md)
-- [Testing](Testing.md)
+- [Departments](Departments)
+- [Employees](Employees)
+- [Import Employees](ImportEmployees)
+- [Import Employees History](ImportEmployeesHistory)
+- [Users](Users)
+- [Testing](Testing)
