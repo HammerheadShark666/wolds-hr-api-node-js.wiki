@@ -38,6 +38,7 @@ The API provides:
 - [Authentication](Authentication.md)
 - [Departments](Departments.md)
 - [Employees](Employees.md)
-- [Import](Import.md)
+- [Import](ImportEmployees.md)
+- [Import Employee History](ImportEmployeesHistory.md)
 - [Users](Users.md)
 - [Testing](Testing.md)
