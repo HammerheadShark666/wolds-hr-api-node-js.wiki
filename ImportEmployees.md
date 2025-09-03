@@ -28,5 +28,7 @@ The server validates the file data and starts the import process. Example respon
 1. Upload an employee file using `POST /v1/import/employees`.  
 2. Server parses and validates the file, storing valid entries in the database.  
 3. An ID is returned to track the import in history, along with a summary count of the import .  
+ 
+### Code
 
-All responses are JSON objects providing the batch ID and status message.
+The code for import employee routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/importEmployee.routes.ts)
