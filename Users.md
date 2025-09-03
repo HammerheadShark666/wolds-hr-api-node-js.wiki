@@ -7,17 +7,19 @@ This API allows you to manage users, including creating, updating, retrieving, a
 To create a new user, send a `POST` request to `/v1/users` with a JSON body containing the username, password, and role:
 ```
 {
-  "username": "newuser",
-  "password": "securepass",
-  "role": "employee"
+  "username": "test@hotmail.com",
+  "password": "Password#1",
+  "confirmPassword": "Password#1",
+  "firstName": "Test",
+  "surname": "Member",
+  "role": "clerk"
 }
 ```
 The server responds with the created user object:
 ```
 {
-  "id": "200",
-  "username": "newuser",
-  "role": "employee"
+  "message": "User added successfully",
+  "userId": "68b7ffb83fb362397e6c3827"
 }
 ```
 
@@ -26,16 +28,18 @@ The server responds with the created user object:
 To update an existing user, send a `PUT` request to `/v1/users` with the updated data. Example request:
 ```
 {
-  "id": "200",
-  "role": "manager"
+  "id": "68b7ffb83fb362397e6c3827", 
+  "firstName": "Test",
+  "surname": "Member",
+  "role": "clerk"
 }
+```
 ```
 The server responds with the updated user object:
 ```
 {
-  "id": "200",
-  "username": "newuser",
-  "role": "manager"
+  "message": "User updated successfully",
+  "userId": "68b7ffb83fb362397e6c3827"
 }
 ```
 ### GET users/:id
@@ -43,9 +47,10 @@ The server responds with the updated user object:
 To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Example response:
 ```
 {
-  "id": "200",
-  "username": "newuser",
-  "role": "manager"
+  "id": "68b7ffb83fb362397e6c3827", 
+  "firstName": "Test",
+  "surname": "Member",
+  "role": "clerk"
 }
 ```
 ### DELETE users/:id
@@ -53,7 +58,8 @@ To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Exam
 To delete a user, send a `DELETE` request to `/v1/users/:id`. The server responds with:
 ```
 {
-  "message": "User deleted"
+  "message": "User deleted successfully",
+  "userId": "68b7ffb83fb362397e6c3827"
 }
 ```
 ### GET users/username/:username
@@ -61,9 +67,10 @@ To delete a user, send a `DELETE` request to `/v1/users/:id`. The server respond
 To find a user by username, send a `GET` request to `/v1/users/username/:username`. Example response:
 ```
 {
-  "id": "200",
-  "username": "newuser",
-  "role": "manager"
+  "id": "68b7ffb83fb362397e6c3827", 
+  "firstName": "Test",
+  "surname": "Member",
+  "role": "clerk"
 }
 ```
 
