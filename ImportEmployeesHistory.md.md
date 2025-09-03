@@ -2,28 +2,56 @@
 
 This API allows you to track and manage previously imported employee data. All requests are validated using Zod schemas and protected with JWT-based authentication using HTTP-only cookies. Asynchronous errors are handled with `asyncUtilWrap`.
 
+### GET import/employees/history
+ 
 To view the full import history, send a `GET` request to `/v1/import/employees/history`. Example response:
 ```
 [
   {
-    "id": "xyz123",
-    "createdAt": "2025-09-03T12:00:00Z",
-    "totalRecords": 50,
-    "imported": 45,
-    "existing": 3,
-    "errors": 2
+    "id": "68b7ffb73fb362397e6c37f0",
+    "date": "2025-09-03T12:00:00Z" 
   },
   {
-    "id": "abc456",
-    "createdAt": "2025-09-02T15:00:00Z",
-    "totalRecords": 30,
-    "imported": 28,
-    "existing": 1,
-    "errors": 1
+    "id": "68b7ffb73fb362397e6c45s1",
+    "date": "2025-09-02T15:00:00Z" 
   }
 ]
 ```
-To view only successfully imported records, send a `GET` request to `/v1/import/employees/history/imported`. To view skipped records (already existing), use `/v1/import/employees/history/existing`. To view failed records, use `/v1/import/employees/history/error`. Each endpoint returns an array of employee objects or error details.
+
+### import/employees/history/imported
+
+To view only successfully imported records with paging, send a `GET` request to `/v1/import/employees/history/imported`. 
+```
+{
+  "id": "68b7ffb73fb362397e6c37f0";
+  "page": 1;
+  "pageSize": 5;
+}
+```
+Example response:
+```
+{
+  "page": 1,
+  "pageSize": 5,
+  "totalEmployees": 12,
+  "totalPages": 3,
+  "employees": [{}]
+}
+```
+
+To view skipped records (already existing), use `/v1/import/employees/history/existing`. 
+
+
+To view failed records, use `/v1/import/employees/history/error`. 
+
+
+
+Each endpoint returns an array of employee objects or error details.
+
+
+
+
+
 
 To delete a specific import batch, send a `DELETE` request to `/v1/import/employees/history/:id`, replacing `:id` with the batch ID. Example response:
 ```
