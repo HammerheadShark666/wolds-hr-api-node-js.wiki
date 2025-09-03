@@ -2,6 +2,8 @@
 
 This API allows you to track and manage previously imported employee data. All requests are validated using Zod schemas and protected with JWT-based authentication using HTTP-only cookies. Asynchronous errors are handled with `asyncUtilWrap`.
 
+---
+
 ### GET import/employees/history
  
 To view the full import history, send a `GET` request to `/v1/import/employees/history`. Example response:
@@ -17,7 +19,7 @@ To view the full import history, send a `GET` request to `/v1/import/employees/h
   }
 ]
 ```
-
+---
 ### POST import/employees/history/imported
 
 To view only successfully imported records with paging, send a `GET` request to `/v1/import/employees/history/imported`. 
@@ -48,7 +50,7 @@ Example response:
   }]
 }
 ```
-
+---
 ### POST import/employees/history/existing
 
 To view skipped records (already existing), use `/v1/import/employees/history/existing`. 
@@ -79,7 +81,7 @@ Example response:
   }]
 }
 ``` 
-
+---
 ### POST import/employees/history/error
 
 To view failed records, use `/v1/import/employees/history/error`. 
@@ -106,7 +108,7 @@ Example response:
                "importEmployeesId": "68b7ffb73fb362397e6c37f0"}] 
 }
 ``` 
-
+---
 ### DELETE import/employees/history/:id
 
 To delete a specific import batch, send a `DELETE` request to `/v1/import/employees/history/:id`, replacing `:id` with the import history id. Example response:
@@ -115,7 +117,7 @@ To delete a specific import batch, send a `DELETE` request to `/v1/import/employ
   "message": "Import history deleted"
 }
 ```
-
+---
 **Middleware and Security:**  
 - `asyncUtilWrap` handles async errors.  
 - `validateAccessToken` checks the HTTP-only `accessToken` cookie.  
@@ -127,6 +129,7 @@ To delete a specific import batch, send a `DELETE` request to `/v1/import/employ
 
 All responses are JSON arrays or objects with consistent structure for tracking import operations.
 
+---
 ### Code
 
 The code for import employee history routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/importEmployeeHistory.routes.ts)
