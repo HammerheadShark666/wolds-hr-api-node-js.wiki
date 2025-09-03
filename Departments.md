@@ -2,6 +2,7 @@
 
 This API allows you to manage departments, including creating, retrieving, updating, and deleting departments. All requests are validated using Zod schemas, and most endpoints are protected with JWT-based authentication (using HTTP-only cookies). The middleware `asyncUtilWrap` handles asynchronous errors centrally.
 
+---
 ### GET /departments 
 
 To list all departments, send a `GET` request to `/v1/departments`. If authenticated, the server will return a JSON array of department objects:
@@ -11,6 +12,7 @@ To list all departments, send a `GET` request to `/v1/departments`. If authentic
   { "id": "2", "name": "Human Resources" }
 ]
 ```
+---
 ### POST /departments
 
 To create a new department, send a `POST` request to `/v1/departments` with a JSON body containing the department name:
@@ -26,6 +28,7 @@ The server will respond with the created department object:
   "name": "Finance"
 }
 ```
+---
 ### GET /departments/:id
 
 To retrieve a specific department by ID, send a `GET` request to `/v1/departments/:id`, replacing `:id` with the department's ID. Example response:
@@ -35,6 +38,7 @@ To retrieve a specific department by ID, send a `GET` request to `/v1/department
   "name": "Engineering"
 }
 ```
+---
 ### GET /departments/name/:name
 
 To retrieve a specific department by name, send a `GET` request to `/v1/departments/name/:name`, replacing `:name` with the department's name. Example response:
@@ -44,6 +48,7 @@ To retrieve a specific department by name, send a `GET` request to `/v1/departme
   "name": "Engineering"
 }
 ```
+---
 ### PUT /departments/:id
 
 To update a department, send a `PUT` request to `/v1/departments/:id` with the updated department data:
@@ -59,6 +64,7 @@ The server will respond with the updated department object:
   "departmentId": 1 
 }
 ```
+---
 ### DELETE /departments/:id
 
 To delete a department, send a `DELETE` request to `/v1/departments/:id`. The response confirms deletion:
@@ -67,6 +73,7 @@ To delete a department, send a `DELETE` request to `/v1/departments/:id`. The re
   "message": "Department deleted" 
 }
 ```
+---
 **Middleware and Security:**  
 - `asyncUtilWrap` ensures all asynchronous errors are handled properly.  
 - `validateAccessToken` middleware checks the HTTP-only `accessToken` cookie for protected routes.  
@@ -79,6 +86,7 @@ To delete a department, send a `DELETE` request to `/v1/departments/:id`. The re
 4. Delete a department using `DELETE /v1/departments/:id`.  
 5. Optionally, find a department by name using `/v1/departments/name/:name`.  
 
+---
 ### Code
 
 The code for department routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/department.routes.ts)
