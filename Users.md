@@ -33,8 +33,7 @@ To update an existing user, send a `PUT` request to `/v1/users` with the updated
   "surname": "Member",
   "role": "clerk"
 }
-```
-```
+``` 
 The server responds with the updated user object:
 ```
 {
