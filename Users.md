@@ -5,65 +5,67 @@ This API allows you to manage users, including creating, updating, retrieving, a
 ### POST users
 
 To create a new user, send a `POST` request to `/v1/users` with a JSON body containing the username, password, and role:
-
+```
 {
   "username": "newuser",
   "password": "securepass",
   "role": "employee"
 }
-
+```
 The server responds with the created user object:
-
+```
 {
   "id": "200",
   "username": "newuser",
   "role": "employee"
 }
+```
 
 ### PUT users
 
 To update an existing user, send a `PUT` request to `/v1/users` with the updated data. Example request:
-
+```
 {
   "id": "200",
   "role": "manager"
 }
-
+```
 The server responds with the updated user object:
-
+```
 {
   "id": "200",
   "username": "newuser",
   "role": "manager"
 }
-
+```
 ### GET users/:id
 
 To retrieve a specific user by ID, send a `GET` request to `/v1/users/:id`. Example response:
-
+```
 {
   "id": "200",
   "username": "newuser",
   "role": "manager"
 }
-
+```
 ### DELETE users/:id
 
 To delete a user, send a `DELETE` request to `/v1/users/:id`. The server responds with:
-
+```
 {
   "message": "User deleted"
 }
-
+```
 ### GET users/username/:username
 
 To find a user by username, send a `GET` request to `/v1/users/username/:username`. Example response:
-
+```
 {
   "id": "200",
   "username": "newuser",
   "role": "manager"
 }
+```
 
 **Middleware and Security:**  
 - `asyncUtilWrap` handles asynchronous errors.  
