@@ -1,4 +1,4 @@
-# Departments
+# Department Endpoints
 
 This API allows you to manage departments, including creating, retrieving, updating, and deleting departments. All requests are validated using Zod schemas, and most endpoints are protected with JWT-based authentication (using HTTP-only cookies). The middleware `asyncUtilWrap` handles asynchronous errors centrally.
 
