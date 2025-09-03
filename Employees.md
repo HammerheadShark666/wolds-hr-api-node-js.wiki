@@ -2,6 +2,7 @@
 
 This API allows you to manage employees, including creating, retrieving, updating, deleting, and searching employees. All request payloads are validated using Zod schemas, and most endpoints are protected with JWT-based authentication using HTTP-only cookies. The middleware `asyncUtilWrap` handles asynchronous errors centrally, and `multerMiddleware` is used for file uploads such as employee photos.
 
+---
 ### GET employees/search
 
 To search employees with filters and paging, send a `GET` request to `/v1/employees/search` with a JSON body:
@@ -38,7 +39,7 @@ The response will be:
   "success": true;
 }
 ```
- 
+---
 ### POST /employees
 
 To create a new employee, send a `POST` request to `/v1/employees` with a JSON body:
@@ -71,7 +72,7 @@ The server responds with the created employee object:
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
 ```
-
+---
 ### GET employees/:id
  
 To retrieve a specific employee by ID, send a `GET` request to `/v1/employees/:id`. Example response:
@@ -90,7 +91,7 @@ To retrieve a specific employee by ID, send a `GET` request to `/v1/employees/:i
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
 ```
-
+---
 ### PUT employees/:id
 
 To update an employee, send a `PUT` request to `/v1/employees/:id` with the updated data:
@@ -123,7 +124,7 @@ The server responds with the updated employee object:
   "department": {"id": "68b7ffb73fb362397e6c37f0", "name": "Marketing"};
 }
 ```
-
+---
 ### DELETE employees/:id
 
 To delete an employee, send a `DELETE` request to `/v1/employees/:id`. Example response:
@@ -133,7 +134,7 @@ To delete an employee, send a `DELETE` request to `/v1/employees/:id`. Example r
   "message": "Employee deleted - 68b7ffb73fb362397e6c37f0"
 }
 ```
-
+---
 ### POST employees/photo/upload/:id
 
 To upload a profile photo for an employee, send a `POST` request to `/v1/employees/photo/upload/:id` with multipart/form-data containing a `photo` field. The server responds with:
@@ -144,7 +145,7 @@ To upload a profile photo for an employee, send a `POST` request to `/v1/employe
   "filename": "00043439-5a84-4135-970d-152b2cd82bbe.jpg"
 } 
 ```
-
+---
 **Middleware and Security:**  
 - `asyncUtilWrap` handles async errors centrally.  
 - `validateAccessToken` ensures the HTTP-only `accessToken` cookie is valid for protected routes.  
@@ -159,6 +160,7 @@ To upload a profile photo for an employee, send a `POST` request to `/v1/employe
 
 All responses are JSON objects or arrays representing employees, ensuring consistent structure for frontend consumption and integration with other services.
 
+---
 ### Code
 
 The code for employee routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/employee.routes.ts)
