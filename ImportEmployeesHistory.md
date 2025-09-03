@@ -1,4 +1,4 @@
-# Employee Import History
+# Employee Import History Endpoints
 
 This API allows you to track and manage previously imported employee data. All requests are validated using Zod schemas and protected with JWT-based authentication using HTTP-only cookies. Asynchronous errors are handled with `asyncUtilWrap`.
 
