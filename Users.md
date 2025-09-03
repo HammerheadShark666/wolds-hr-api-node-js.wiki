@@ -1,4 +1,4 @@
-# Users
+# Users Endpoints
 
 This API allows you to manage users, including creating, updating, retrieving, and deleting user accounts. All request payloads are validated using Zod schemas, and protected endpoints require JWT-based authentication using HTTP-only cookies. The middleware `asyncUtilWrap` handles asynchronous errors centrally.
 
