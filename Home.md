@@ -7,6 +7,9 @@ This project is an **Express.js REST API** built with:
 - **JWT (jsonwebtoken)** for authentication and authorization.
 - **Multer** for file uploads.
 - **Jest** for testing.
+- **Azure Storage**
+- **Hosted on Azure Web App**
+- **Deployed with CI/CD through Github**
 
 The API provides:
 - Authentication (login, logout, refresh, current user)
