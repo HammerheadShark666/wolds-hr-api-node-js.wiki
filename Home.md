@@ -12,7 +12,7 @@ The API provides:
 - Authentication (login, logout, refresh, current user)
 - Employee & Department management
 - User administration
-- Import/export features
+- Import employees
 
 ---
 
