@@ -44,6 +44,14 @@ The api is hosted on an Azure App Service.
 
 ---
 
+## Storage
+
+Photos are stored in an Azure Storage Container
+
+<img width="900" src="https://github.com/user-attachments/assets/9df40b23-5860-4d08-8376-1232caea16f5" />
+
+---
+
 ## Middleware
 - **asyncUtilWrap** → Wraps async route handlers for error handling
 - **validateAccessToken** → Verifies JWT access token
