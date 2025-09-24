@@ -1,6 +1,6 @@
 # Employee Import Endpoints
 
-This API endpoint allows you to import employees from CSV or Excel files. Requests are validated using Zod schemas. File uploads are handled via `multerMiddleware`, and asynchronous errors are managed with `asyncUtilWrap`. Protected routes require JWT-based authentication stored in HTTP-only cookies.
+This API endpoint allows you to import employees from CSV file. Requests are validated using Zod schemas. File uploads are handled via `multerMiddleware`, and asynchronous errors are managed with `asyncUtilWrap`. Protected routes require JWT-based authentication stored in HTTP-only cookies.
 
 ---
 
