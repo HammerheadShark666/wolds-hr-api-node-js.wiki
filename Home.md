@@ -38,7 +38,7 @@ The database is a MongoDB database, hosted on MongoDb Atlas.
 
 ## Hosting
 
-The api is hosted in an Azure App Service.
+The api is hosted on an Azure App Service.
 
 <img width="900" src="https://github.com/user-attachments/assets/81b37838-8ffc-427e-9f92-5f6a4ee14699" />
 
